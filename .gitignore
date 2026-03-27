@@ -1,0 +1,12 @@
+node_modules/
+context-engine-*.log
+.sealflow/logs/
+.sealflow/tmp/
+.sealflow/sessions/*
+!.sealflow/sessions/.gitkeep
+.sealflow/events/*
+!.sealflow/events/.gitkeep
+.sealflow/snapshots/*
+!.sealflow/snapshots/.gitkeep
+.sealflow/locks/*
+!.sealflow/locks/.gitkeep

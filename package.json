@@ -1,0 +1,18 @@
+{
+  "name": "sealflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SealFlow Phase 0/1 MVP skeleton",
+  "bin": {
+    "sealflow": "./bin/sealflow.js"
+  },
+  "scripts": {
+    "start": "node ./bin/sealflow.js",
+    "cli": "node ./bin/sealflow.js",
+    "test": "node --test ./test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
